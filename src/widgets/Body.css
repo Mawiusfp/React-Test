@@ -1,0 +1,41 @@
+.body-container {
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.6) 0%, rgba(30, 41, 59, 0.4) 100%);
+    border-radius: 12px;
+    padding: 2em;
+    margin: 2em 0;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    animation: slideIn 0.8s ease-out;
+}
+
+.images-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5em;
+    margin: 2em 0;
+}
+
+.images-container img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid var(--border-color);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.images-container img:hover {
+    transform: scale(1.08) translateY(-5px);
+    border-color: var(--primary-color);
+    box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+}
+
+@media (max-width: 768px) {
+    .images-container img {
+        width: 120px;
+        height: 120px;
+    }
+}

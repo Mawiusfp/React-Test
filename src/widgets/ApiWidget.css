@@ -1,0 +1,42 @@
+.api-widget {
+    background: rgba(236, 72, 153, 0.1);
+    border: 2px solid var(--secondary-color);
+    border-radius: 12px;
+    padding: 2em;
+    margin: 2em 0;
+    transition: all 0.3s ease;
+}
+
+.api-widget:hover {
+    background: rgba(236, 72, 153, 0.15);
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.3);
+}
+
+.api-widget h3 {
+    color: var(--secondary-color);
+    margin-top: 0;
+}
+
+.api-widget button {
+    background: linear-gradient(135deg, var(--secondary-color), #d946ef);
+    border-color: var(--secondary-color);
+}
+
+.api-widget button:hover {
+    border-color: #d946ef;
+}
+
+.api-content {
+    margin-top: 1.5em;
+    padding: 1.5em;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .api-widget {
+        padding: 1.5em;
+    }
+}
